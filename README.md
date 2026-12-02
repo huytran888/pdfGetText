@@ -11,7 +11,7 @@ Sample code of getting text from a PDF using PDF SDK
  4. The download will be a zip file like foxitpdfsdk_12_0_<OS>_python.zip
  5. Unzip the file and located the gsdk_sn.txt and gsdk_key.txt located at foxitpdfsdk_12_0_<OS>_python\FoxitPDFSDKPython2
  6. Replace the sn value with the sn value found in gsdk_sn.txt where sn=
- 7. Replace the sn value with the sign value found in gsdk_sn.txt where sign=
+ 7. Replace the sn value with the sign value found in gsdk_sn.txt where sign=  
  *Note: See foxitpdfsdk_12_0_win_python\examples\simple_demo\annotation\annotation.py and the value of sn and key as an example.*
  8. pip install FoxitPDFSDKPython3
  9. python pdf2text.py
